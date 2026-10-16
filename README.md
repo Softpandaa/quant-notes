@@ -1,8 +1,6 @@
 # Quant Notes
 
-Lecture notes in mathematics, statistics and quantitative finance, written from the courses I took at The Chinese University of Hong Kong (BSc) and Fordham University (MS in Quantitative Finance). They are written for students: each volume follows its courses' content, definitions and level of rigour, every result is proved or cited to a named text, and errors in the original material are corrected.
-
-The notes are organised by topic. Each volume opens with an overview and a table of the courses it draws on, and cites the two Preliminaries volumes for the foundations.
+Study notes in mathematics, statistics and quantitative finance, written from the UG and PG courses I took. The notes are organised by topic. Each volume opens with an overview and a table of the courses it draws on, and cites the two Preliminaries volumes for the foundations.
 
 ## Volumes
 
@@ -10,10 +8,6 @@ The notes are organised by topic. Each volume opens with an overview and a table
 |---|---|
 | [Preliminaries I: Mathematics](notes/Prelim-I-Mathematics.pdf) | Foundations; analysis of one variable; linear algebra; analysis of several variables |
 | [Preliminaries II: Probability and Statistics](notes/Prelim-II-Probability-and-Statistics.pdf) | Probability; statistical inference |
-
-## How the volumes connect
-
-The Preliminaries are published; the topic volumes are in preparation. An arrow points from a volume to a volume that builds on it.
 
 ```mermaid
 flowchart TD
@@ -49,10 +43,6 @@ flowchart TD
   class RFA,CFA,DE,NUM,OPT,STAT,ML,SPC math
   class FMC,INV,DER,FIC fin
 ```
-
-## Reading the PDFs
-
-Sections and results are numbered within each part. Every reference is a link, including references between volumes, which work when the PDFs are in the same folder.
 
 ## Copyright
 
