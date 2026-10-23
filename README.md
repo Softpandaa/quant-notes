@@ -8,6 +8,8 @@ Study notes in mathematics, statistics and quantitative finance, written from th
 |---|---|
 | [Preliminaries I: Mathematics](notes/Prelim-I-Mathematics.pdf) | Foundations; analysis of one variable; linear algebra; analysis of several variables |
 | [Preliminaries II: Probability and Statistics](notes/Prelim-II-Probability-and-Statistics.pdf) | Probability; statistical inference |
+| [Real and Functional Analysis](notes/Real-and-Functional-Analysis.pdf) | Metric spaces; measure and integration; functional analysis |
+| [Complex and Fourier Analysis](notes/Complex-and-Fourier-Analysis.pdf) | Complex analysis; Fourier analysis; further complex analysis |
 
 ```mermaid
 flowchart TD
