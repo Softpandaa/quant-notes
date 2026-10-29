@@ -11,6 +11,7 @@ Study notes in mathematics, statistics and quantitative finance, written from th
 | [Real and Functional Analysis](notes/Real-and-Functional-Analysis.pdf) | Metric spaces; measure and integration; functional analysis |
 | [Complex and Fourier Analysis](notes/Complex-and-Fourier-Analysis.pdf) | Complex analysis; Fourier analysis; further complex analysis |
 | [Differential Equations](notes/Differential-Equations.pdf) | Ordinary differential equations; partial differential equations |
+| [Numerical Analysis](notes/Numerical-Analysis.pdf) | Equations and numerical linear algebra; approximation; numerical methods for differential equations |
 
 ```mermaid
 flowchart TD
