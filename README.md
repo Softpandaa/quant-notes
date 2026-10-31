@@ -1,6 +1,6 @@
 # Quant Notes
 
-Study notes in mathematics, statistics and quantitative finance, written from the UG and PG courses I took. The notes are organised by topic. Each volume opens with an overview and cites the Preliminaries volumes for the foundations; [Sources.md](Sources.md) lists, for each course, the volumes and sections that draw on it.
+Study notes in mathematics, statistics and quantitative finance, written from the UG and PG courses I took. The notes are organised by topic. 
 
 ## Volumes
 
