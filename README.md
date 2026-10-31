@@ -1,21 +1,23 @@
 # Quant Notes
 
-Study notes in mathematics, statistics and quantitative finance, written from the UG and PG courses I took. The notes are organised by topic. Each volume opens with an overview and a table of the courses it draws on, and cites the two Preliminaries volumes for the foundations.
+Study notes in mathematics, statistics and quantitative finance, written from the UG and PG courses I took. The notes are organised by topic. Each volume opens with an overview and cites the Preliminaries volumes for the foundations; [Sources.md](Sources.md) lists, for each course, the volumes and sections that draw on it.
 
 ## Volumes
 
 | Volume | Contents |
 |---|---|
-| [Preliminaries I: Mathematics](notes/Prelim-I-Mathematics.pdf) | Foundations; analysis of one variable; linear algebra; analysis of several variables |
+| [Preliminaries I-A: Mathematics](notes/Prelim-I-A-Mathematics.pdf) | Foundations; analysis of one variable |
+| [Preliminaries I-B: Mathematics](notes/Prelim-I-B-Mathematics.pdf) | Linear algebra; analysis of several variables |
 | [Preliminaries II: Probability and Statistics](notes/Prelim-II-Probability-and-Statistics.pdf) | Probability; statistical inference |
 | [Real and Functional Analysis](notes/Real-and-Functional-Analysis.pdf) | Metric spaces; measure and integration; functional analysis |
 | [Complex and Fourier Analysis](notes/Complex-and-Fourier-Analysis.pdf) | Complex analysis; Fourier analysis; further complex analysis |
-| [Differential Equations](notes/Differential-Equations.pdf) | Ordinary differential equations; partial differential equations |
+| [Differential Equations](notes/Differential-Equations.pdf) | Ordinary differential equations; partial differential equations; appendix: differential forms and the generalised Stokes theorem |
 | [Numerical Analysis](notes/Numerical-Analysis.pdf) | Equations and numerical linear algebra; approximation; numerical methods for differential equations |
 
 ```mermaid
 flowchart TD
-  P1["Preliminaries I<br/>Mathematics"]
+  P1A["Preliminaries I-A<br/>Mathematics"]
+  P1B["Preliminaries I-B<br/>Mathematics"]
   P2["Preliminaries II<br/>Probability and Statistics"]
   RFA["Real and<br/>Functional Analysis"]
   CFA["Complex and<br/>Fourier Analysis"]
@@ -29,7 +31,8 @@ flowchart TD
   INV["Investments and Quantitative<br/>Asset Management"]
   DER["Derivatives"]
   FIC["Fixed Income,<br/>Interest Rates and Credit"]
-  P1 --> P2 & RFA & OPT
+  P1A --> P1B
+  P1B --> P2 & RFA & OPT
   P2 --> STAT & FMC
   RFA --> CFA
   CFA --> DE
@@ -43,7 +46,7 @@ flowchart TD
   classDef prelim fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
   classDef math fill:#EEEDFE,stroke:#534AB7,color:#26215C
   classDef fin fill:#FAECE7,stroke:#993C1D,color:#4A1B0C
-  class P1,P2 prelim
+  class P1A,P1B,P2 prelim
   class RFA,CFA,DE,NUM,OPT,STAT,ML,SPC math
   class FMC,INV,DER,FIC fin
 ```
