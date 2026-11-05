@@ -13,6 +13,7 @@ Study notes in mathematics, statistics and quantitative finance, written from th
 | [Complex and Fourier Analysis](notes/Complex-and-Fourier-Analysis.pdf) | Complex analysis; Fourier analysis; further complex analysis |
 | [Differential Equations](notes/Differential-Equations.pdf) | Ordinary differential equations; partial differential equations; appendix: differential forms and the generalised Stokes theorem |
 | [Numerical Analysis](notes/Numerical-Analysis.pdf) | Equations and numerical linear algebra; approximation; numerical methods for differential equations |
+| [Optimisation, Operations Research and Games](notes/Optimisation-Operations-Research-and-Games.pdf) | Linear programming and network flows; convex analysis and duality; optimisation algorithms; game theory |
 
 ```mermaid
 flowchart TD
