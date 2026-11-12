@@ -14,6 +14,10 @@ Study notes in mathematics, statistics and quantitative finance, written from th
 | [Differential Equations](notes/Differential-Equations.pdf) | Ordinary differential equations; partial differential equations; appendix: differential forms and the generalised Stokes theorem |
 | [Numerical Analysis](notes/Numerical-Analysis.pdf) | Equations and numerical linear algebra; approximation; numerical methods for differential equations |
 | [Optimisation, Operations Research and Games](notes/Optimisation-Operations-Research-and-Games.pdf) | Linear programming and network flows; convex analysis and duality; optimisation algorithms; game theory |
+| [Statistical Inference, Regression and Time Series](notes/Statistical-Inference-Regression-and-Time-Series.pdf) | Regression; nonparametric statistics; Bayesian inference; time series |
+| [Machine Learning](notes/Machine-Learning.pdf) | Statistical learning theory; supervised learning methods; neural networks and deep learning; unsupervised, graphical, causal, text and reinforcement learning |
+| [Stochastic Processes and Calculus](notes/Stochastic-Processes-and-Calculus.pdf) | Markov chains and Poisson processes; probability foundations and martingales; Brownian motion and Itô calculus; change of measure and risk-neutral pricing; simulation |
+| [Financial Markets and Corporate Finance](notes/Financial-Markets-and-Corporate-Finance.pdf) | Financial markets, interest rates and securities; risk, return and asset pricing; forwards, futures and options; trading, financing and market structure; corporate finance; risk management, insurance and risk measures |
 
 ```mermaid
 flowchart TD
@@ -34,13 +38,13 @@ flowchart TD
   FIC["Fixed Income,<br/>Interest Rates and Credit"]
   P1A --> P1B
   P1B --> P2 & RFA & OPT
-  P2 --> STAT & FMC
+  P2 --> STAT
   RFA --> CFA
   CFA --> DE
   DE --> NUM & STAT
   OPT --> STAT
   STAT --> ML & SPC
-  SPC --> INV & DER
+  SPC --> FMC & INV & DER
   NUM --> DER
   FMC --> INV & FIC
   DER --> FIC
