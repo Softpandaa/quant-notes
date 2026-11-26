@@ -18,6 +18,8 @@ Study notes in mathematics, statistics and quantitative finance, written from th
 | [Machine Learning](notes/Machine-Learning.pdf) | Statistical learning theory; supervised learning methods; neural networks and deep learning; unsupervised, graphical, causal, text and reinforcement learning |
 | [Stochastic Processes and Calculus](notes/Stochastic-Processes-and-Calculus.pdf) | Markov chains and Poisson processes; probability foundations and martingales; Brownian motion and Itô calculus; change of measure and risk-neutral pricing; simulation |
 | [Financial Markets and Corporate Finance](notes/Financial-Markets-and-Corporate-Finance.pdf) | Financial markets, interest rates and securities; risk, return and asset pricing; forwards, futures and options; trading, financing and market structure; corporate finance; risk management, insurance and risk measures |
+| [Investments and Quantitative Asset Management](notes/Investments-and-Quantitative-Asset-Management.pdf) | Securities, returns and preferences; portfolio theory and asset pricing; efficiency, valuation and performance; volatility, filtering and trading rules; alternative investments |
+| [Derivatives](notes/Derivatives.pdf) | Forwards and futures; options without a model; pricing models; Greeks, hedging and option trading; volatility; exotic options and structured products; numerical methods |
 
 ```mermaid
 flowchart TD
@@ -46,7 +48,7 @@ flowchart TD
   STAT --> ML & SPC
   SPC --> FMC & INV & DER
   NUM --> DER
-  FMC --> INV & FIC
+  FMC --> INV & DER & FIC
   DER --> FIC
   classDef prelim fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
   classDef math fill:#EEEDFE,stroke:#534AB7,color:#26215C
