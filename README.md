@@ -9,55 +9,33 @@ Study notes in mathematics, statistics and quantitative finance, written from th
 | [Preliminaries I-A: Mathematics](notes/Prelim-I-A-Mathematics.pdf) | Foundations; analysis of one variable |
 | [Preliminaries I-B: Mathematics](notes/Prelim-I-B-Mathematics.pdf) | Linear algebra; analysis of several variables |
 | [Preliminaries II: Probability and Statistics](notes/Prelim-II-Probability-and-Statistics.pdf) | Probability; statistical inference |
-| [Real and Functional Analysis](notes/Real-and-Functional-Analysis.pdf) | Metric spaces; measure and integration; functional analysis |
-| [Complex and Fourier Analysis](notes/Complex-and-Fourier-Analysis.pdf) | Complex analysis; Fourier analysis; further complex analysis |
-| [Differential Equations](notes/Differential-Equations.pdf) | Ordinary differential equations; partial differential equations; appendix: differential forms and the generalised Stokes theorem |
-| [Numerical Analysis](notes/Numerical-Analysis.pdf) | Equations and numerical linear algebra; approximation; numerical methods for differential equations |
-| [Optimisation, Operations Research and Games](notes/Optimisation-Operations-Research-and-Games.pdf) | Linear programming and network flows; convex analysis and duality; optimisation algorithms; game theory |
-| [Statistical Inference, Regression and Time Series](notes/Statistical-Inference-Regression-and-Time-Series.pdf) | Regression; nonparametric statistics; Bayesian inference; time series |
-| [Machine Learning](notes/Machine-Learning.pdf) | Statistical learning theory; supervised learning methods; neural networks and deep learning; unsupervised, graphical, causal, text and reinforcement learning |
-| [Stochastic Processes and Calculus](notes/Stochastic-Processes-and-Calculus.pdf) | Markov chains and Poisson processes; probability foundations and martingales; Brownian motion and Itô calculus; change of measure and risk-neutral pricing; simulation |
-| [Financial Markets and Corporate Finance](notes/Financial-Markets-and-Corporate-Finance.pdf) | Financial markets, interest rates and securities; risk, return and asset pricing; forwards, futures and options; trading, financing and market structure; corporate finance; risk management, insurance and risk measures |
-| [Investments and Quantitative Asset Management](notes/Investments-and-Quantitative-Asset-Management.pdf) | Securities, returns and preferences; portfolio theory and asset pricing; efficiency, valuation and performance; volatility, filtering and trading rules; alternative investments |
-| [Derivatives](notes/Derivatives.pdf) | Forwards and futures; options without a model; pricing models; Greeks, hedging and option trading; volatility; exotic options and structured products; numerical methods |
+| [Measure and Integration](notes/M1-Measure-and-Integration.pdf) | Measure and integration |
+| [Metric Spaces and Functional Analysis](notes/M2-Metric-Spaces-and-Functional-Analysis.pdf) | Metric spaces; functional analysis |
+| [Complex Analysis](notes/M3-Complex-Analysis.pdf) | Complex analysis; further complex analysis |
+| [Fourier Analysis](notes/M4-Fourier-Analysis.pdf) | Fourier series; Fourier transform |
+| [Ordinary Differential Equations](notes/M5-Ordinary-Differential-Equations.pdf) | Ordinary differential equations |
+| [Partial Differential Equations](notes/M6-Partial-Differential-Equations.pdf) | Partial differential equations |
+| [Numerical Analysis](notes/M7-Numerical-Analysis.pdf) | Equations and numerical linear algebra; approximation; numerical methods for differential equations |
+| [Algorithms](notes/M8-Algorithms.pdf) | Analysis of algorithms; design techniques; graphs and complexity |
+| [Linear Programming, Networks and Games](notes/M9-Linear-Programming-Networks-and-Games.pdf) | Linear programming and network flows; game theory |
+| [Convex Optimisation](notes/M10-Convex-Optimisation.pdf) | Convex analysis and duality; optimisation algorithms |
+| [Markov Chains and Poisson Processes](notes/M11-Markov-Chains-and-Poisson-Processes.pdf) | Markov chains; Poisson and jump processes |
+| [Martingales and Stochastic Calculus](notes/M12-Martingales-and-Stochastic-Calculus.pdf) | Probability foundations and martingales; Brownian motion and Itô calculus |
+| [Regression and Nonparametric Statistics](notes/M13-Regression-and-Nonparametric-Statistics.pdf) | Regression; nonparametric statistics |
+| [Bayesian Statistics and Monte Carlo](notes/M14-Bayesian-Statistics-and-Monte-Carlo.pdf) | Bayesian inference; Monte Carlo; Bayesian models |
+| [Time Series](notes/M15-Time-Series.pdf) | Time series |
+| [Machine Learning](notes/M16-Machine-Learning.pdf) | Statistical learning theory; supervised learning methods; neural networks and deep learning; unsupervised, graphical, causal, text and reinforcement learning |
+| [Financial Markets and Trading](notes/F1-Financial-Markets-and-Trading.pdf) | Markets and the time value of money; funds and exchange-traded products; trading, financing and market structure |
+| [Investments and Asset Management](notes/F2-Investments-and-Asset-Management.pdf) | Returns and preferences; portfolio theory and asset pricing; efficiency, valuation and performance; volatility, filtering and trading rules; alternative and sustainable investments; quantitative portfolio management |
+| [Corporate Finance](notes/F3-Corporate-Finance.pdf) | Valuation; capital structure and payout |
+| [Derivatives](notes/F4-Derivatives.pdf) | Forwards and futures; options without a model; pricing models; Greeks, hedging and option trading; volatility; exotic options and structured products; numerical methods |
+| [Fixed Income and Interest Rates](notes/F5-Fixed-Income-and-Interest-Rates.pdf) | Bonds and fixed-income markets; the yield curve: fitting and statistics; term-structure models; rate futures, swaps and curve construction; interest-rate options and volatility |
+| [Credit Risk](notes/F6-Credit-Risk.pdf) | Single-name credit; portfolio credit |
+| [Risk Management and Insurance](notes/F7-Risk-Management-and-Insurance.pdf) | Risk management; insurance |
+| [Mortgage-Backed Securities and Structured Finance](notes/F8-Mortgage-Backed-Securities-and-Structured-Finance.pdf) | Securitisation and the mortgage market; prepayment and home prices; valuation, risk and hedging; structured products and mortgage credit |
 
-```mermaid
-flowchart TD
-  P1A["Preliminaries I-A<br/>Mathematics"]
-  P1B["Preliminaries I-B<br/>Mathematics"]
-  P2["Preliminaries II<br/>Probability and Statistics"]
-  RFA["Real and<br/>Functional Analysis"]
-  CFA["Complex and<br/>Fourier Analysis"]
-  DE["Differential<br/>Equations"]
-  NUM["Numerical<br/>Analysis"]
-  OPT["Optimisation, Operations<br/>Research and Games"]
-  STAT["Statistical Inference,<br/>Regression and Time Series"]
-  ML["Machine<br/>Learning"]
-  SPC["Stochastic Processes<br/>and Calculus"]
-  FMC["Financial Markets and<br/>Corporate Finance"]
-  INV["Investments and Quantitative<br/>Asset Management"]
-  DER["Derivatives"]
-  FIC["Fixed Income,<br/>Interest Rates and Credit"]
-  P1A --> P1B
-  P1B --> P2 & RFA & OPT
-  P2 --> STAT
-  RFA --> CFA
-  CFA --> DE
-  DE --> NUM & STAT
-  OPT --> STAT
-  STAT --> ML & SPC
-  SPC --> FMC & INV & DER
-  NUM --> DER
-  FMC --> INV & DER & FIC
-  DER --> FIC
-  classDef prelim fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
-  classDef math fill:#EEEDFE,stroke:#534AB7,color:#26215C
-  classDef fin fill:#FAECE7,stroke:#993C1D,color:#4A1B0C
-  class P1A,P1B,P2 prelim
-  class RFA,CFA,DE,NUM,OPT,STAT,ML,SPC math
-  class FMC,INV,DER,FIC fin
-```
+![Series map: the volumes in reading order, with an arrow from each volume to the volumes that build on it](series-map.png)
 
 ## Copyright
 
-© 2026 Samson LAM. All rights reserved.
+© 2026 Samson Lam. All rights reserved.
